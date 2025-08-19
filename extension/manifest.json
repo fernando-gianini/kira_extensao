@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Kira - AI Copilot",
+  "version": "1.0.0",
+  "description": "Copiloto de IA para pilotos de drones e operadores de guindastes",
+  
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "identity"
+  ],
+  "oauth2": {
+    "client_id": "30389451995-grvgorivrmgv5jp0l4acpgvo4lebpg4j.apps.googleusercontent.com",
+    "scopes": ["openid", "email", "profile"]
+  },
+  
+  "host_permissions": [
+    "<all_urls>",
+    "https://accounts.google.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  
+  "background": {
+    "service_worker": "background/service_worker.js"
+  },
+  
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "css": ["ui/fab.css"],
+      "run_at": "document_end"
+    }
+  ],
+  
+  "web_accessible_resources": [
+    {
+      "resources": ["ui/*", "assets/*"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  
+  "action": {
+    "default_popup": "",
+    "default_title": "Kira AI Copilot"
+  },
+  
+  "icons": {
+    "16": "assets/icon-16.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  }
+}

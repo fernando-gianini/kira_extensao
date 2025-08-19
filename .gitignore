@@ -1,0 +1,55 @@
+# Arquivos de configuração sensíveis
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+logs/
+*.log
+
+# Dados de pilotos (contém informações pessoais)
+pilots/
+
+# Relatórios gerados
+reports/
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Extensão empacotada
+kira_extension.zipkira_web/.venv/
+kira_web/kira_model/
+kira_web/results/
+*.pdf
